@@ -2,25 +2,18 @@
   "wa": "6285273203339",
   "products": [
     {
-      "name": "Akun Roblox",
-      "category": "Roblox",
-      "price": 0,
-      "desc": "Tambahkan detail akun, item, dan level lewat halaman admin.",
-      "image": ""
-    },
-    {
-      "name": "Akun game lainnya",
-      "category": "Lainnya",
-      "price": 0,
-      "desc": "Tambahkan stok akun yang tersedia lewat halaman admin.",
-      "image": ""
-    },
-    {
       "name": "Fishit ",
       "category": "Roblox",
       "price": 130000,
       "desc": "Wr 8 bit",
       "image": "/foto/1000115776.jpg"
+    },
+    {
+      "name": "Fishit ",
+      "category": "Roblox",
+      "price": 55000,
+      "desc": "Datpol ",
+      "image": "/foto/1000108825.png"
     }
   ],
   "robux": [
