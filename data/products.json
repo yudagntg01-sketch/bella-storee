@@ -60,36 +60,52 @@
   ],
   "robux": [
     {
+      "amount": 200,
+      "price": 25000
+    },
+    {
+      "amount": 100,
+      "price": 12500
+    },
+    {
+      "amount": 400,
+      "price": 50000
+    },
+    {
+      "amount": 300,
+      "price": 37500
+    },
+    {
       "amount": 500,
-      "price": 60000
+      "price": 62500
+    },
+    {
+      "amount": 600,
+      "price": 75000
+    },
+    {
+      "amount": 700,
+      "price": 87500
+    },
+    {
+      "amount": 800,
+      "price": 100000
+    },
+    {
+      "amount": 900,
+      "price": 112500
     },
     {
       "amount": 1000,
-      "price": 120000
+      "price": 125000
     },
     {
       "amount": 1500,
-      "price": 180000
+      "price": 187500
     },
     {
       "amount": 2000,
-      "price": 240000
-    },
-    {
-      "amount": 2500,
-      "price": 300000
-    },
-    {
-      "amount": 3000,
-      "price": 360000
-    },
-    {
-      "amount": 3500,
-      "price": 420000
-    },
-    {
-      "amount": 4000,
-      "price": 480000
+      "price": 250000
     }
   ]
 }
