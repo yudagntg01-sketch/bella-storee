@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bella Storee – Akun Game & Robux</title>
+<meta name="claude:search" content="Toko online Bella Storee untuk membeli akun game dan top up Robux Roblox lewat username. Pelanggan memilih paket atau akun, lalu pesanan dikirim ke admin lewat WhatsApp. Tampilan terang, ramah ponsel, mirip katalog toko game kecil.">
+<style>
+:root{--bg:#f5f4ff;--card:#ffffff;--ink:#1d1b3a;--muted:#5b5978;--line:#dcd9f2;--brand:#4a3df0;--brand-ink:#ffffff;--pop:#ff4f93;--soft:#ebe9ff;--ok:#12805c;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12112a;--card:#1d1b3d;--ink:#f3f2ff;--muted:#b4b1d6;--line:#38355f;--brand:#8c84ff;--brand-ink:#12112a;--pop:#ff7fb0;--soft:#2a2756;--ok:#4fd8a4}}
+:root[data-theme="dark"]{--bg:#12112a;--card:#1d1b3d;--ink:#f3f2ff;--muted:#b4b1d6;--line:#38355f;--brand:#8c84ff;--brand-ink:#12112a;--pop:#ff7fb0;--soft:#2a2756;--ok:#4fd8a4}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+h1,h2,h3,.brand{font-family:"Baloo 2","Nunito Sans",system-ui,sans-serif;line-height:1.15;margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--pop);outline-offset:2px}
+.wrap{width:min(1040px,100% - 32px);margin-inline:auto}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--card)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--card);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:12px}
+.brand{font-size:24px;font-weight:800;color:var(--brand);text-decoration:none}
+.links{display:flex;gap:6px}
+.links a{padding:10px 14px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+.links a:hover{background:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:12px 22px;border:0;border-radius:14px;background:var(--brand);color:var(--brand-ink);font-weight:800;font-size:17px;text-decoration:none;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.alt{background:var(--soft);color:var(--ink)}
+.btn.wa{background:#1fa855;color:#fff}
+.btn.sm{min-height:44px;padding:8px 16px;font-size:15px}
+.hero{padding:40px 0 20px}
+.hero h1{font-size:clamp(34px,7vw,56px);font-weight:800;max-width:15ch}
+.hero p{color:var(--muted);max-width:46ch;margin:14px 0 24px;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+section{padding:36px 0}
+h2{font-size:clamp(26px,4.5vw,34px);font-weight:800}
+.sub{color:var(--muted);margin:6px 0 20px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
+.rbx{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;align-items:start}
+.packs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.pack{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-height:68px;padding:12px 14px;border:2px solid var(--line);border-radius:14px;background:var(--bg);cursor:pointer;text-align:left}
+.pack b{font-size:18px}.pack span{color:var(--muted);font-size:15px}
+.pack[aria-pressed="true"]{border-color:var(--brand);background:var(--soft)}
+label{display:block;font-weight:700;margin:0 0 6px}
+.in{width:100%;min-height:52px;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg)}
+.in:focus{border-color:var(--brand);outline:none}
+.hint{color:var(--muted);font-size:14px;margin:6px 0 0}
+.total{display:flex;justify-content:space-between;align-items:baseline;border-top:1px dashed var(--line);margin:16px 0;padding-top:14px}
+.total strong{font-family:"Baloo 2",sans-serif;font-size:30px;color:var(--brand)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.chip{min-height:44px;padding:8px 18px;border:2px solid var(--line);border-radius:999px;background:var(--card);font-weight:700;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{aspect-ratio:16/10;display:grid;place-items:center;background:var(--soft);font-size:44px}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.cb{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cb h3{font-size:21px}.cb p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.cat{font-size:13px;font-weight:800;color:var(--pop)}
+.price{font-family:"Baloo 2",sans-serif;font-size:24px;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:s;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--brand);color:var(--brand-ink);font-weight:800;margin-bottom:10px}
+.steps b{display:block;font-size:18px}.steps span{color:var(--muted);font-size:15px}
+footer{border-top:1px solid var(--line);padding:24px 0 96px;color:var(--muted);font-size:15px}
+.frow{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.linkbtn{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;min-height:44px}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:8;box-shadow:0 8px 24px #0004}
+[hidden]{display:none!important}
+.toast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:30;max-width:min(92vw,420px);padding:14px 18px;border-radius:14px;background:var(--ink);color:var(--bg);font-weight:700;display:none}
+.toast.show{display:block}
+.modal{position:fixed;inset:0;z-index:20;background:#0009;display:none;align-items:flex-end;justify-content:center}
+.modal.show{display:flex}
+.sheet{width:min(560px,100%);max-height:92vh;overflow:auto;background:var(--card);border-radius:22px 22px 0 0;padding:22px}
+.sheet .f{margin-bottom:14px}
+.arow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+@media(max-width:720px){.links{display:none}.rbx,.steps{grid-template-columns:1fr}.hero{padding-top:28px}.btn.full{width:100%}}
+@media(min-width:721px){.modal{align-items:center}.sheet{border-radius:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="#atas">Bella Storee</a>
+  <nav class="links" aria-label="Menu"><a href="#robux">Top up Robux</a><a href="#akun">Akun game</a><a href="#cara">Cara order</a></nav>
+  <button class="btn sm wa" onclick="chat()">Chat WhatsApp</button>
+</div></header>
+
+<main class="wrap" id="atas">
+  <div class="hero">
+    <h1>Akun game dan Robux, order lewat WhatsApp.</h1>
+    <p>Pilih paket atau akun, isi username, lalu kirim pesanan ke admin. Tanpa daftar, tanpa ribet.</p>
+    <div class="cta"><a class="btn" href="#robux">Top up Robux</a><a class="btn alt" href="#akun">Lihat akun game</a></div>
+  </div>
+
+  <section id="robux">
+    <h2>Top up Robux</h2>
+    <p class="sub">Dikirim lewat username. Pilih jumlah, lalu isi username Roblox kamu.</p>
+    <div class="panel rbx">
+      <div>
+        <label id="lp">1. Pilih jumlah Robux</label>
+        <div class="packs" id="packs" role="group" aria-labelledby="lp"></div>
+      </div>
+      <div>
+        <div class="f"><label for="ru">2. Username Roblox</label>
+          <input class="in" id="ru" autocomplete="off" autocapitalize="off" placeholder="Contoh: bella_gamer">
+          <p class="hint">Cek ejaan sebelum kirim. Ini bukan password.</p></div>
+        <div class="f" style="margin-top:14px"><label for="rn">Catatan (boleh kosong)</label><input class="in" id="rn" placeholder="Pesan untuk admin"></div>
+        <div class="total"><span>Total bayar</span><strong id="tot">Rp0</strong></div>
+        <button class="btn wa full" style="width:100%" onclick="orderRobux()">Pesan lewat WhatsApp</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="akun">
+    <h2>Akun game</h2>
+    <p class="sub">Semua akun yang tersedia sekarang.</p>
+    <div class="chips" id="chips" role="group" aria-label="Filter kategori"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="cara">
+    <h2>Cara order</h2>
+    <p class="sub">Tiga langkah, selesai dalam satu menit.</p>
+    <ol class="steps">
+      <li><b>Pilih</b><span>Pilih paket Robux atau akun game yang kamu mau.</span></li>
+      <li><b>Kirim</b><span>Tekan tombol pesan. WhatsApp terbuka dengan pesan yang sudah terisi.</span></li>
+      <li><b>Bayar dan terima</b><span>Admin konfirmasi stok dan cara bayar, lalu memproses pesananmu.</span></li>
+    </ol>
+  </section>
+</main>
+
+<footer><div class="wrap frow"><span>© <span id="yr"></span> Bella Storee</span></div></footer>
+
+<button class="btn wa fab" onclick="chat()" aria-label="Chat admin lewat WhatsApp">💬 Chat admin</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>
+let ROBUX={500:60000,1000:120000,1500:180000,2000:240000,2500:300000,3000:360000,3500:420000,4000:480000};
+let products=[],wa="",filter="Semua",amount=500,delId=null,art=null;
+const $=id=>document.getElementById(id), rp=n=>"Rp"+Number(n||0).toLocaleString("id-ID");
+const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let tt;function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("show"),3500)}
+function send(msg){
+ if(!wa){toast("Nomor WhatsApp admin belum diisi. Buka Kelola toko untuk mengisinya.");return}
+ const url="https://wa.me/"+wa.replace(/\D/g,"")+(msg?"?text="+encodeURIComponent(msg):"");
+ window.open(url,"_blank","noopener")||(location.href=url)}
+function chat(){send("Halo Bella Storee, saya mau tanya.")}
+function renderPacks(){$("packs").innerHTML=Object.keys(ROBUX).map(n=>`<button class="pack" aria-pressed="${n==amount}" onclick="pick(${n})"><b>${Number(n).toLocaleString("id-ID")} Robux</b><span>${rp(ROBUX[n])}</span></button>`).join("");$("tot").textContent=rp(ROBUX[amount])}
+function pick(n){amount=n;renderPacks()}
+function orderRobux(){const u=$("ru").value.trim();if(!u){toast("Isi username Roblox dulu.");$("ru").focus();return}
+ send(`Halo Bella Storee, saya mau order Robux via username.\nUsername: ${u}\nJumlah: ${amount.toLocaleString("id-ID")} Robux\nHarga: ${rp(ROBUX[amount])}\nCatatan: ${$("rn").value.trim()||"-"}`)}
+function renderChips(){$("chips").innerHTML=["Semua","Roblox","Lainnya"].map(c=>`<button class="chip" aria-pressed="${c===filter}" onclick="setF('${c}')">${c==="Lainnya"?"Game lain":c}</button>`).join("")}
+function setF(c){filter=c;renderChips();renderGrid()}
+function renderGrid(){const l=products.filter(p=>filter==="Semua"||(filter==="Roblox"?p.category==="Roblox":p.category!=="Roblox"));
+ $("grid").innerHTML=l.length?l.map(p=>`<article class="card"><div class="thumb">${p.image?`<img src="${p.image}" alt="${esc(p.name)}" loading="lazy">`:"🎮"}</div><div class="cb"><span class="cat">${esc(p.category)}</span><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p><div class="price">${p.price>0?rp(p.price):"Tanya admin"}</div><button class="btn wa" onclick="order(${p.id})">Pesan akun ini</button></div></article>`).join(""):"<p class=sub>Belum ada akun di kategori ini. Chat admin untuk cek stok terbaru.</p>"}
+function order(id){const p=products.find(x=>x.id===id);if(p)send(`Halo Bella Storee, saya mau pesan:\nProduk: ${p.name}\nKategori: ${p.category}\nHarga: ${p.price>0?rp(p.price):"mohon info harga"}\nMasih tersedia?`)}
+$("yr").textContent=new Date().getFullYear();if(window.netlifyIdentity)netlifyIdentity.on("init",u=>{if(!u)netlifyIdentity.on("login",()=>{location.href="/admin/"})});
+renderChips();renderPacks();$("grid").innerHTML="<p class=sub>Memuat katalog...</p>";
+fetch("data/products.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{products=(d.products||[]).map((p,i)=>({...p,id:i+1,price:Number(p.price)||0}));wa=d.wa||"";
+ if(d.robux&&d.robux.length){ROBUX={};d.robux.forEach(x=>ROBUX[x.amount]=Number(x.price));amount=d.robux[0].amount}
+ renderPacks();renderGrid()}).catch(()=>{$("grid").innerHTML="<p class=sub>Katalog gagal dimuat. Muat ulang halaman atau chat admin.</p>"});
+</script>
+</body>
+</html>
