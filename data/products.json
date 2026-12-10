@@ -1,29 +1,60 @@
 {
- "wa": "6285273203339",
- "products": [
-  {
-   "name": "Akun Roblox",
-   "category": "Roblox",
-   "price": 0,
-   "desc": "Tambahkan detail akun, item, dan level lewat halaman admin.",
-   "image": ""
-  },
-  {
-   "name": "Akun game lainnya",
-   "category": "Lainnya",
-   "price": 0,
-   "desc": "Tambahkan stok akun yang tersedia lewat halaman admin.",
-   "image": ""
-  }
- ],
- "robux": [
-  {"amount": 500, "price": 60000},
-  {"amount": 1000, "price": 120000},
-  {"amount": 1500, "price": 180000},
-  {"amount": 2000, "price": 240000},
-  {"amount": 2500, "price": 300000},
-  {"amount": 3000, "price": 360000},
-  {"amount": 3500, "price": 420000},
-  {"amount": 4000, "price": 480000}
- ]
+  "wa": "6285273203339",
+  "products": [
+    {
+      "name": "Akun Roblox",
+      "category": "Roblox",
+      "price": 0,
+      "desc": "Tambahkan detail akun, item, dan level lewat halaman admin.",
+      "image": ""
+    },
+    {
+      "name": "Akun game lainnya",
+      "category": "Lainnya",
+      "price": 0,
+      "desc": "Tambahkan stok akun yang tersedia lewat halaman admin.",
+      "image": ""
+    },
+    {
+      "name": "Fishit ",
+      "category": "Roblox",
+      "price": 130000,
+      "desc": "Wr 8 bit",
+      "image": "/foto/1000115776.jpg"
+    }
+  ],
+  "robux": [
+    {
+      "amount": 500,
+      "price": 60000
+    },
+    {
+      "amount": 1000,
+      "price": 120000
+    },
+    {
+      "amount": 1500,
+      "price": 180000
+    },
+    {
+      "amount": 2000,
+      "price": 240000
+    },
+    {
+      "amount": 2500,
+      "price": 300000
+    },
+    {
+      "amount": 3000,
+      "price": 360000
+    },
+    {
+      "amount": 3500,
+      "price": 420000
+    },
+    {
+      "amount": 4000,
+      "price": 480000
+    }
+  ]
 }
