@@ -14,6 +14,20 @@
       "price": 55000,
       "desc": "Datpol ",
       "image": "/foto/1000108825.png"
+    },
+    {
+      "name": "BSAE",
+      "category": "Roblox",
+      "price": 25000,
+      "desc": "Kapak: Kapak Davy Jones (Ilahi), 64Qa Kekuatan\nX2 kecapan kapak\nPermata 61m",
+      "image": "/foto/1000116059.jpg"
+    },
+    {
+      "name": "SAE",
+      "category": "Roblox",
+      "price": 65000,
+      "desc": "Speed 25.7T (×512)\nX2 pertumbuhan \nServer murni\nAll max",
+      "image": "/foto/1000116058.jpg"
     }
   ],
   "robux": [
