@@ -1,0 +1,31 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: "foto"
+public_folder: "/foto"
+collections:
+  - name: toko
+    label: Toko
+    files:
+      - name: katalog
+        label: Katalog dan harga
+        file: data/products.json
+        fields:
+          - {label: "Nomor WhatsApp admin (format 62...)", name: wa, widget: string}
+          - label: Akun game
+            name: products
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - {label: Nama, name: name, widget: string}
+              - {label: Kategori, name: category, widget: select, options: [Roblox, Lainnya]}
+              - {label: "Harga (0 = tanya admin)", name: price, widget: number, value_type: int, min: 0}
+              - {label: Deskripsi, name: desc, widget: text, required: false}
+              - {label: Foto, name: image, widget: image, required: false}
+          - label: Harga Robux
+            name: robux
+            widget: list
+            summary: "{{fields.amount}} Robux"
+            fields:
+              - {label: Jumlah Robux, name: amount, widget: number, value_type: int}
+              - {label: "Harga (Rp)", name: price, widget: number, value_type: int}
