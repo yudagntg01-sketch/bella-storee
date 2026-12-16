@@ -159,7 +159,7 @@ function renderGrid(){const l=products.filter(p=>filter==="Semua"||(filter==="Ro
 function order(id){const p=products.find(x=>x.id===id);if(p)send(`Halo Bella Storee, saya mau pesan:\nProduk: ${p.name}\nKategori: ${p.category}\nHarga: ${p.price>0?rp(p.price):"mohon info harga"}\nMasih tersedia?`)}
 $("yr").textContent=new Date().getFullYear();if(window.netlifyIdentity)netlifyIdentity.on("init",u=>{if(!u)netlifyIdentity.on("login",()=>{location.href="/admin/"})});
 renderChips();renderPacks();$("grid").innerHTML="<p class=sub>Memuat katalog...</p>";
-fetch("data/products.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{products=(d.products||[]).map((p,i)=>({...p,id:i+1,price:Number(p.price)||0}));wa=d.wa||"";
+fetch("data/products.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{products=(d.products||[]).map((p,i)=>({...p,id:i+1,price:Number(p.price)||0})).sort((x,y)=>(x.price>0?x.price:1e12)-(y.price>0?y.price:1e12));wa=d.wa||"";
  if(d.robux&&d.robux.length){ROBUX={};d.robux.forEach(x=>ROBUX[x.amount]=Number(x.price));amount=d.robux[0].amount}
  renderPacks();renderGrid()}).catch(()=>{$("grid").innerHTML="<p class=sub>Katalog gagal dimuat. Muat ulang halaman atau chat admin.</p>"});
 </script>
