@@ -24,10 +24,11 @@
     },
     {
       "name": "MOBILE LEGEND ",
-      "category": "Lainnya",
+      "category": "Mobile Legends",
       "price": 150000,
       "desc": "Kolektor ternama V\nSkin 189\nEmblem max",
-      "image": "/foto/1000116612.png"
+      "image": "/foto/1000116612.png",
+      "sold": true
     },
     {
       "name": "Fishit ",
