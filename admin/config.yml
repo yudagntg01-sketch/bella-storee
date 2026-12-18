@@ -1,6 +1,8 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: yudagntg01-sketch/bella-storee
   branch: main
+  base_url: https://sveltia-cms-auth.yudagntg01.workers.dev
 media_folder: "foto"
 public_folder: "/foto"
 collections:
