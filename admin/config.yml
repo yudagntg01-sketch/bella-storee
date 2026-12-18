@@ -14,16 +14,17 @@ collections:
         file: data/products.json
         fields:
           - {label: "Nomor WhatsApp admin (format 62...)", name: wa, widget: string}
-          - label: Akun game
+          - label: Produk
             name: products
             widget: list
             summary: "{{fields.name}}"
             fields:
               - {label: Nama, name: name, widget: string}
-              - {label: Kategori, name: category, widget: select, options: [Roblox, Lainnya]}
+              - {label: Kategori, name: category, widget: select, options: [Free Fire, Mobile Legends, Roblox, Robux, Layanan]}
               - {label: "Harga (0 = tanya admin)", name: price, widget: number, value_type: int, min: 0}
               - {label: Deskripsi, name: desc, widget: text, required: false}
               - {label: Foto, name: image, widget: image, required: false}
+              - {label: "Sudah terjual?", name: sold, widget: boolean, default: false, required: false}
           - label: Harga Robux
             name: robux
             widget: list
