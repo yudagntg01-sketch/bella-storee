@@ -169,6 +169,22 @@
       "image": "/foto/1000136330.jpg",
       "desc": "-  EX IMMO \n-  Log : MOONTON\n- TOTAL SKIN : 371\n- EMBLEM : MAX ALL\n- kolektor terhormat V\n- RINCIAN SKIN : SS",
       "price": 200000
+    },
+    {
+      "sold": false,
+      "name": "ML301",
+      "category": "Mobile Legends",
+      "price": 750000,
+      "desc": "-  EX IMMO \n-  Log : MOONTON\n- TOTAL SKIN : 528\n- EMBLEM : MAX ALL\n- kolektor juragan V\n- RINCIAN SKIN : SS",
+      "image": "/foto/1000136821.png"
+    },
+    {
+      "sold": false,
+      "name": "ML302",
+      "category": "Mobile Legends",
+      "price": 250000,
+      "desc": "-  EX IMMO \n-  Log : MOONTON\n- TOTAL SKIN : 375\n- EMBLEM : MAX ALL\n- kolektor terhormat 2 V\n- RINCIAN SKIN : SS",
+      "image": "/foto/1000136819.png"
     }
   ],
   "robux": [
